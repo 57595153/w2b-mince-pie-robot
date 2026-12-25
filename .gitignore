@@ -1,0 +1,7 @@
+node_modules/
+output/
+out/
+tmp/
+*.tar.gz
+.DS_Store
+Thumbs.db
